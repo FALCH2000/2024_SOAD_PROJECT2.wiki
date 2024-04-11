@@ -42,5 +42,36 @@ Un ejemplo:
     "message": "OK",
     "data": "I understand. Thank you for sharing."
 
+2. Codigo 400:
 
+Este código nos indica que la entrada no es válida. Existen 2 casos, el texto de entrada tiene una longitud menor a 5 o no se logró encontrar un texto de entrada. 
 
+    "status_code": 400,
+    "message": "Bad Request",
+    "data": String
+
+Ejemplos:
+    
+    1. Texto de entrada tiene una longitud menor a 5
+    "status_code": 400,
+    "message": "Bad Request",
+    "data": "Texto debe tener al menos 5 caracteres"
+
+    2. No se logró encontrar un texto de entrada
+    "status_code": 400,
+    "message": "Bad Request",
+    "data": "Texto no encontrado"
+
+3. Codigo 404
+
+Este código nos indica que el tipo de solicitud no existe.
+
+    "status_code": 404,
+    "message": "Not Found",
+    "data": String
+
+Ejemplo:
+
+    "status_code": 404,
+    "message": "Not Found",
+    "data": "Ruta no encontrada"
