@@ -40,6 +40,67 @@ El resultado retornado viene en una estructura como la siguiente:
     "message": string
 
 ## Gestor de reservaciones
+### POST
+Esta solicitud crea una reservación en el restaurante.
+#### Entrada
+La entrada del gestor viene dado por un Json con el siguiente formato:
+
+
+    "nombre": String,
+    "cedula": String,
+    "dia": Date String in “YYYY-MM-DD”,
+    "hora": Time String  in “HH:MM”, HH in 24 hour format.
+    "mesa": String, must be numerical
+
+
+Un ejemplo:
+
+    "nombre": "Juan",
+    "cedula": "118670690",
+    "dia": "2024-04-07",
+    "hora": "12:00",
+    "mesa": "8"
+
+
+#### Salidas
+Esta solicitud tiene 4 posibles respuestas.
+1. Codigo 200:
+
+Este código nos indica que todo se ejecutó correctamente. 
+
+    "status_code": 200,
+    "message": "OK",
+    "data": {
+        "nombre": nombre,
+        "cedula": cedula,
+        "dia": dia,
+        "hora": hora,
+        "mesa": str(mesa),
+        "id_reservacion": id_reservacion
+    }
+
+
+Un ejemplo:
+
+    "status_code": 200,
+    "message": "OK",
+    "data": {
+        "nombre": “Juan”,
+        "cedula": “118670690”,
+        "dia": 2024-04-07",
+        "hora": "12:00",
+        "mesa": “8”,
+        "id_reservacion": 1
+    }
+
+
+2. Codigo 400:
+
+Este código nos indica que la reserva no es válida.
+
+    "status_code": 400,
+    "message": "Error: Mesa no disponible.",
+     "data": ""
 
 ## Gestor de retroalimentación
 Este Cloud Function está basado en una API HTTP, del cual solo contiene un tipo de solicitud definida, Get. 
