@@ -1,2 +1,8 @@
-Tal como se mencionó en la arquitectura, existen distintos micro-servicios para la aplicación. Los servicios relacionados serían: el restaurante interactivo, que corresponde a la aplicación visual del cliente. El gestor de recomendaciones, encargado de recomendar al usuario un menú según una o dos selecciones del menú. El gestor de reservaciones, encargado de mantener el orden y control de las reservaciones en el restaurante.Finalmente, el gestor de retroalimentación del cliente, encargado de generar un texto basándonos en el sentimiento del usuario.
-# Cloud Functions:
+Tal como se mencionó en la arquitectura, existen distintos micro-servicios para la aplicación. Los servicios relacionados serían: el restaurante interactivo, que corresponde a la aplicación visual del cliente. El gestor de recomendaciones, encargado de recomendar al usuario un menú según una o dos selecciones del menú. El gestor de reservaciones, encargado de mantener el orden y control de las reservaciones en el restaurante.Finalmente, el gestor de retroalimentación, encargado de generar un texto basándonos en el sentimiento del usuario. Como forman una parte tan integral de la aplicación se describe que necesita como utilizarlos y qué podemos esperar en el retorno.
+
+# Cloud Functions
+## Gestor de recomendaciones
+
+## Gestor de reservaciones
+
+## Gestor de retroalimentación
