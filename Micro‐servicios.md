@@ -40,6 +40,41 @@ El resultado retornado viene en una estructura como la siguiente:
     "message": string
 
 ## Gestor de reservaciones
+### GET
+Esta solicitud devuelve los datos de disponibilidad del restaurante.
+#### Entrada
+La entrada está vacía.
+	
+#### Salidas
+Ejemplo:
+
+    "status_code": 200,
+    "message": "OK",
+    "data": {
+    "disponibilidad": [
+        {
+            "dia": "2024-04-07",
+            "horas": [
+                {
+                    "hora": "10:00",
+                    "mesas": {
+                        "1": true,
+                        "2": true,
+                        "3": true,
+                        "4": true,
+                        "5": true,
+                        "6": true,
+                        "7": true,
+                        "8": true,
+                        "9": true,
+                        "10": true
+                    }
+                }
+	        ]
+       }
+    ]
+
+
 ### POST
 Esta solicitud crea una reservación en el restaurante.
 #### Entrada
