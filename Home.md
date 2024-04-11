@@ -6,7 +6,7 @@ Las secciones de la documentación son las siguientes:
 
 1. [Micro-servicios](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Micro‐servicios)
 
-1. [Seguridad y Escalabilidad](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Organizaci%C3%B3n-layout-del-proyecto)
+1. [Seguridad y Escalabilidad](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Seguridad-y-Escalabilidad)
 
 1. [Gestión de Errores](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Argumentos-del-API)
 
