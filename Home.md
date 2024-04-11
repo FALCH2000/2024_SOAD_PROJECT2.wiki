@@ -12,7 +12,7 @@ Las secciones de la documentación son las siguientes:
 
 1. [Estrategias de Despliegue](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Diagramas-del-Proyecto)
 
-1. [Costos](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Organizaci%C3%B3n-layout-del-proyecto)
+1. [Costos](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Costos)
 
 1. [Pruebas y Validación](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Argumentos-del-API)
 
