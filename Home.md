@@ -4,7 +4,7 @@ Las secciones de la documentación son las siguientes:
 
 1. [Arquitectura](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Arquitectura)
 
-1. [Cloud Functions](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Est%C3%A1ndares-de-programaci%C3%B3n)
+1. [Micro-servicios](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Est%C3%A1ndares-de-programaci%C3%B3n)
 
 1. [Seguridad y Escalabilidad](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Organizaci%C3%B3n-layout-del-proyecto)
 
