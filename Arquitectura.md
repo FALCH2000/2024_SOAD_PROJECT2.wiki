@@ -25,5 +25,6 @@ Este Diagrama corresponde al micro-servicio encargado de las reservaciones de lo
 
 ### Feedback Service
 Este Diagrama corresponde al micro-servicio encargado de responder adecuadamente a la retroalimentación del cliente.
-![Soa-Proyecto2-Diagrama-Contenedores-Feedback-Service](https://github.com/FALCH2000/2024_SOAD_PROJECT2/assets/5053572/228bc6c4-d7e6-4a5e-ad4d-30cae5623849)
+![Soa-Proyecto2-Diagrama-Contenedores-Feedback-Service (1)](https://github.com/FALCH2000/2024_SOAD_PROJECT2/assets/5053572/67bfd3c0-561b-428f-9d0c-4c9f1619ffe6)
+
 
