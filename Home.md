@@ -14,6 +14,6 @@ Las secciones de la documentación son las siguientes:
 
 1. [Costos](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Costos)
 
-1. [Pruebas y Validación](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Argumentos-del-API)
+1. [Pruebas y Validación](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Pruebas-y-Validación)
 
 1. [Referencias y Recursos](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Diagramas-del-Proyecto)
