@@ -34,9 +34,9 @@ El resultado retornado viene en una estructura como la siguiente:
                 "Name":"string",
                 "CourseType":"string"
             }
-          ]
+         ]
      },
-    "success": bool,}
+    "success": bool
     "message": string
 
 ## Gestor de reservaciones
