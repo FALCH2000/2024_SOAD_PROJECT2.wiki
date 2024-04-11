@@ -2,7 +2,7 @@ Este proyecto corresponde al Segundo proyecto programado del curso de Arquitectu
 
 Las secciones de la documentación son las siguientes:
 
-1. [Arquitectura](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Herramientas-Utilizadas)
+1. [Arquitectura](https://github.com/FALCH2000/2024_SOAD_PROJECT2/wiki/Arquitectura)
 
 1. [Cloud Functions](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Est%C3%A1ndares-de-programaci%C3%B3n)
 
