@@ -8,6 +8,7 @@ Se realiza una prueba unitaria con pytest consultando las funciones de forma ind
 
 ## Gestor de Reservas:
 Se realiza una prueba unitaria con pytest consultando las funciones de forma individual con datos inventados.  Se puede ver un ejemplo en la siguiente imagen:
+
 ![image](https://github.com/FALCH2000/2024_SOAD_PROJECT2/assets/5053572/5d1a04eb-57bb-4cf2-a587-46f178fe4f2a)
 
 ## Gestor de Retroalimentación:
