@@ -18,6 +18,7 @@ Se realiza una prueba unitaria con pytest consultando las funciones de forma ind
 
 # Pruebas de integración
 Para integrar los módulos a “producción” estos debían pasar por todas las pruebas que traían, de forma que git workflow mostrará que aprobaron las pruebas. Junto a esto, se realizaron pruebas desde python llamando a la API directamente mediante HTTP.
+
 ![image](https://github.com/FALCH2000/2024_SOAD_PROJECT2/assets/5053572/3f60e11d-d80d-4770-8860-250f7185db55)
 
 # Pruebas de carga
