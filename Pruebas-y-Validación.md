@@ -23,5 +23,3 @@ Para integrar los módulos a “producción” estos debían pasar por todas las
 
 # Pruebas de carga
 No se realizaron pruebas de cargas
-# Pruebas de carga
-No se realizaron pruebas de cargas
