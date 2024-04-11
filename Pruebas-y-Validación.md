@@ -22,4 +22,10 @@ Para integrar los módulos a “producción” estos debían pasar por todas las
 ![image](https://github.com/FALCH2000/2024_SOAD_PROJECT2/assets/5053572/3f60e11d-d80d-4770-8860-250f7185db55)
 
 # Pruebas de carga
-No se realizaron pruebas de cargas
+Se realizaron varias peticiones al servicio, dentro de los logs de Google se encuentran las estadísticas de cada una. Con esto se logran sacar ciertas estadísticas. Esto se puede ver en la siguiente imagen.
+
+![image](https://github.com/FALCH2000/2024_SOAD_PROJECT2/assets/5053572/dc1996cb-f90c-4315-8716-9ccb8a345f27)
+
+Esto trae números importantes como cuánto tiempo tardó en ejecutar el request, cuantos datos mando y el tipo de resultado.Con esto podemos sacar datos como el tiempo promedio de la función.
+
+
