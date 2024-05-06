@@ -1,4 +1,5 @@
-#Descripción de la arquitectura
+# Descripción de la arquitectura
+
 Para la ejecución de esta aplicación se implementó una arquitectura basada en servicios, donde la aplicación que interactúa con el cliente o usuario depende de 3 micro-servicios, un gestor de reservaciones, un gestor de recomendaciones para un menú y un gestor de sentimiento del usuario. Esto se puede ver mejor en el diagrama de contexto, donde se puede ver como cada uno de estos interactúan entre sí. Cada Micro-servicio se encarga de una funcionalidad específica de la aplicación de forma que no se comunican entre ellas directamente. Esto se puede ver mejor en los diagramas de contenedores, ya que, tal y como muestran solo se comunican con la aplicación central nuestra. Junto a esto, se debe destacar que al ser micro-servicios es fácil escalar el sistema. Por ejemplo si hubieran muchos feedbacks de forma que saturan al gestor de retroalimentación, se puede crear otro gestor y dividir la carga entre ellos sin afectar los otros 2 micro-servicios. Las solicitudes entre servicios son mediante HTTP y Json.
 
 ## Diagrama de contexto
